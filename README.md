@@ -1,9 +1,9 @@
 # Standalone Apollo EM Planner (SL+ST Closed-Loop) & 0.29 ms Zero-OSQP Eigen3 FEM Smoother
 
-[![Full 4-Module Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%204--Module%20Source%20%2434%20Early--Bird-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem)
+[![Full 4-Module Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%204--Module%20Source%20%2434%20Launch-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem)
 [![Free ROS 2 Debug Skill](https://img.shields.io/badge/Free%20%240%2B-ROS%202%20Autonomy%20Debug%20Skill-22C55E?style=for-the-badge)](https://gumroadalbert.gumroad.com/l/autonomy-debug)
 
-> **Showcase & Benchmark Repository:** This public repository hosts the live demonstration media, GCC 11.4 `-O3` hardware benchmarks, and complete LaTeX technical manual. Full **4-Module Standalone C++17 + MATLAB** source code is available on [Gumroad ($34 Early-Bird, regularly $49)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem).
+> **Showcase & Benchmark Repository:** This public repository hosts the live demonstration media, GCC 11.4 `-O3` hardware benchmarks, and complete LaTeX technical manual. Full **4-Module Standalone C++17 + MATLAB** source code is available on [Gumroad (Launch price: $34)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem).
 
 ![Apollo EM Planner & Zero-OSQP Eigen3 FEM Live Demo](docs/media/em_fem_demo.gif)
 
@@ -35,7 +35,7 @@ This standalone 4-module suite implements Apollo's complete **EM Planner (Frenet
 
 ## Get the Complete 4-Module Standalone Package
 
-👉 **[Download Standalone Apollo EM Planner + Zero-OSQP Eigen3 FEM ZIP ($34 Early-Bird)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem)**
+👉 **[Download Standalone Apollo EM Planner + Zero-OSQP Eigen3 FEM ZIP (Launch price: $34)](https://gumroadalbert.gumroad.com/l/apollo-em-planner-fem)**
 
 ---
 
